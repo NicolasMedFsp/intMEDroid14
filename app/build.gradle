@@ -1,0 +1,24 @@
+plugins {
+    id 'com.android.application' version '8.13.2'
+}
+
+android {
+    namespace 'app.intmedroid'
+    compileSdk 35
+    buildFeatures { buildConfig = true }
+    packaging.resources.excludes += ['META-INF/AL2.0', 'META-INF/LGPL2.1', 'META-INF/DEPENDENCIES']
+    packaging.jniLibs.useLegacyPackaging = true
+    defaultConfig {
+        applicationId 'app.intmedroid'
+        minSdk 28
+        targetSdk 34
+        versionCode 15
+        versionName '14.0'
+    }
+}
+
+
+dependencies {
+}
+
+

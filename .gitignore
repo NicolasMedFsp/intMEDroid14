@@ -1,0 +1,14 @@
+*.apk
+*.jks
+*.keystore
+local.properties
+google-services.json
+build/
+.gradle/
+audit-500/
+*.gguf
+harrison.pdf
+app/src/main/jniLibs/
+harrison.db
+harrison.json
+smoke-english.json
